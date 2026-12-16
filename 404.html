@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The language of love</title>
+    <script>
+      // GitHub Pages 404 fallback: redirect to index.html for SPA routing
+      const path = window.location.pathname
+      const repo = '/love-words-flower'
+      const target = path.startsWith(repo) ? path.replace(repo, repo + '/index.html') : '/index.html'
+      window.location.replace(target)
+    </script>
+  </head>
+  <body>
+    <p>Redirecting&hellip; <a href="/love-words-flower/">Go to the flower</a></p>
+  </body>
+</html>
